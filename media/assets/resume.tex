@@ -4,7 +4,7 @@
 % License : MIT
 %------------------------
 
-\documentclass[letterpaper,11pt]{article}
+\documentclass[letterpaper,10pt]{article}
 
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
@@ -13,8 +13,10 @@
 \usepackage[usenames,dvipsnames]{color}
 \usepackage{verbatim}
 \usepackage{enumitem}
-\usepackage[pdftex]{hyperref}
+\usepackage[hidelinks]{hyperref}
 \usepackage{fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{svg.path}
 
 
 \pagestyle{fancy}
@@ -38,8 +40,10 @@
 
 % Sections formatting
 \titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+  \scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{2pt}
+\setlist[itemize,1]{topsep=5pt,itemsep=5pt,parsep=1pt}
 
 %-------------------------
 % Custom commands
@@ -72,6 +76,14 @@
 
 \newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
 
+\newcommand{\resumeMetric}[3]{%
+  \href{#1}{\normalfont\footnotesize
+    \raisebox{-0.5pt}{\resizebox{!}{7pt}{\tikz[yscale=-1]{\fill svg {#2};}}}\,#3}}
+\newcommand{\resumeStars}[2]{\resumeMetric{https://github.com/#1}{M8 0 L10.3 5.1 L16 5.9 L11.8 9.8 L12.9 15.5 L8 12.7 L3.1 15.5 L4.2 9.8 L0 5.9 L5.7 5.1 Z}{#2}}
+\newcommand{\resumeDownloads}[2]{\resumeMetric{#1}{M7 0 H9 V7 H13 L8 12 L3 7 H7 Z M1 11 H3 V14 H13 V11 H15 V16 H1 Z}{#2}}
+\newcommand{\resumeCitations}[2]{\resumeMetric{https://scholar.google.com/scholar?cites=#1}{M0 0 H7 V5 C7 9 5 12 1 14 L0 12 C2.6 10.4 3.7 8.8 4 7 H0 Z M10 0 H17 V5 C17 9 15 12 11 14 L10 12 C12.6 10.4 13.7 8.8 14 7 H10 Z}{#2}}
+\newcommand{\resumePublicationMetrics}[3]{\item[] {\footnotesize #1\qquad #2\qquad #3}}
+
 \renewcommand{\labelitemii}{$\circ$}
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
@@ -87,7 +99,7 @@
 
 %----------HEADING-----------------
 \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-  \textbf{\href{https://phospheneser.github.io/}{\Large Zhe Xu}} & Email: \href{mailto:zxu24@m.fudan.edu.cn}{zxu24@m.fudan.edu.cn}\\
+  \textbf{\href{https://phospheneser.github.io/}{\Large Zhe Xu}} & Email: \href{mailto:zxu26@m.fudan.edu.cn}{zxu26@m.fudan.edu.cn}\\
   \href{https://phospheneser.github.io/}{https://phospheneser.github.io} & GitHub: \href{https://github.com/Phospheneser}{github.com/Phospheneser} \\
 \end{tabular*}
 
@@ -131,7 +143,7 @@
       \resumeItemListEnd
 
     \resumeSubheading
-      {Nuclear Power Institute of China, No. 8 Institute}{Chengdu, China}
+      {Nuclear Power Institute of China, No. 8 Institute}{Shanghai, China}
       {Algorithm Intern}{Jul 2023 -- Oct 2023}
       \resumeItemListStart
         \resumeItemPlain{Participated in a clean-energy large model project, responsible for RLHF fine-tuning tasks.}
@@ -152,32 +164,55 @@
 \section{Publications}
   \resumeSubHeadingListStart
     \resumeSubheadingSimple
-      {DetectiveQA: Evaluating Long-Context Reasoning on Detective Novels}{ICLR 2025}
+      {\href{https://arxiv.org/abs/2610.23374}{MOSS-Image Technical Report}}{arXiv 2026}
       \resumeItemListStart
-        \resumeItemPlain{\textbf{Zhe Xu}, Jiasheng Ye, Xiaoran Liu, Xiangyang Liu, Tianxiang Sun, Zhigeng Liu, Qipeng Guo, Linlin Li, Qun Liu, Xuanjing Huang, Xipeng Qiu}
-        \resumeItemPlain{A narrative reasoning benchmark based on detective novels with very long contexts (avg. 100K+ tokens), offering 1,200 Chinese-English QA pairs with detailed reasoning chains.}
+        \resumePublicationMetrics{\resumeStars{OpenMOSS/MOSS-Image}{3.2k}}
+          {\resumeDownloads{https://modelpulse.ifsp.dev/model/OpenMOSS-Team/MOSS-Image-Base}{13.49M family downloads}}
+          {\resumeCitations{15382892548389095924}{2}}
+        \resumeItemPlain{MOSI.AI. \textbf{Zhe Xu} co-led the project.}
+        \resumeItemPlain{A 5B diffusion transformer renders Chinese and English text in user-specified layouts, with open \href{https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base}{Base} and \href{https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT}{SFT} weights.}
       \resumeItemListEnd
 
     \resumeSubheadingSimple
-      {VLABench: Language-Conditioned Robotics Manipulation Benchmark}{CVPR 2025}
+      {\href{https://openreview.net/forum?id=zjaV5zmlkl}{Towards True Speech-to-Speech Models Without Text Guidance}}{ICLR 2026}
       \resumeItemListStart
-        \resumeItemPlain{Shiduo Zhang, \textbf{Zhe Xu}, Peiju Liu, Xiaopeng Yu, Yuan Li, Qinghui Gao, Zhaoye Fei, Zhangyue Yin, Zuxuan Wu, Yu-Gang Jiang, Xipeng Qiu}
-        \resumeItemPlain{First benchmark for VLA with long-horizon reasoning tasks, focusing on evaluation and definition.}
+        \resumePublicationMetrics{\resumeStars{OpenMOSS/MOSS-Speech}{149}}
+          {\resumeDownloads{https://huggingface.co/collections/fnlp/moss-speech-68dbab23bc98501afede0cd3}{4.1k}}
+          {\resumeCitations{13442455799135252915}{12}}
+        \resumeItemPlain{Xingjian Zhao and \textbf{Zhe Xu} (equal contribution), Luozhijie Jin, et al.}
+        \resumeItemPlain{MOSS-Speech answers spoken questions directly using separate output layers for speech and text.}
       \resumeItemListEnd
 
     \resumeSubheadingSimple
-      {LongSafety: Enhance Safety for Long-Context LLMs}{arXiv 2024}
+      {\href{https://arxiv.org/abs/2602.08794}{MOVA: Towards Scalable and Synchronized Video-Audio Generation}}{arXiv 2026}
       \resumeItemListStart
-        \resumeItemPlain{Mianqiu Huang, ..., \textbf{Zhe Xu}, et al.}
-        \resumeItemPlain{A specialized safety alignment dataset for long-context LLMs spanning 8 tasks with $\sim$17K samples.}
+        \resumePublicationMetrics{\resumeStars{OpenMOSS/MOVA}{1.16k}}
+          {\resumeDownloads{https://huggingface.co/collections/OpenMOSS-Team/mova}{1.23M}}
+          {\resumeCitations{17629653266957963804}{45}}
+        \resumeItemPlain{SII-OpenMOSS Team. \textbf{Zhe Xu} was a core contributor.}
+        \resumeItemPlain{A 32B mixture-of-experts model (18B active) generates video with synchronized speech, sound effects, and music.}
       \resumeItemListEnd
 
     \resumeSubheadingSimple
-      {MOSS-Speech: True Speech-to-Speech Models Without Text Guidance}{arXiv 2024}
+      {\href{https://arxiv.org/abs/2409.02465}{DetectiveQA: Evaluating Long-Context Reasoning on Detective Novels}}{ICLR 2025}
       \resumeItemListStart
-        \resumeItemPlain{SLM Team (contributor)}
-        \resumeItemPlain{Modality-based layer splitting architecture with frozen pre-training strategy for native speech processing.}
+        \resumePublicationMetrics{\resumeStars{Phospheneser/DetectiveQA}{6}}
+          {\resumeDownloads{https://huggingface.co/datasets/Phospheneser/DetectiveQA}{9.3k}}
+          {\resumeCitations{1885863291152225628}{36}}
+        \resumeItemPlain{\textbf{Zhe Xu}, Jiasheng Ye, Xiaoran Liu, et al.}
+        \resumeItemPlain{1,200 bilingual QA pairs with reasoning chains test comprehension of detective novels averaging over 100K tokens.}
       \resumeItemListEnd
+
+    \resumeSubheadingSimple
+      {\href{https://arxiv.org/abs/2412.18194}{VLABench: Language-Conditioned Robotics Manipulation Benchmark}}{CVPR 2025}
+      \resumeItemListStart
+        \resumePublicationMetrics{\resumeStars{OpenMOSS/VLABench}{481}}
+          {\resumeDownloads{https://huggingface.co/VLABench/datasets}{343k}}
+          {\resumeCitations{278180337844270131}{326}}
+        \resumeItemPlain{Shiduo Zhang, \textbf{Zhe Xu}, Peiju Liu, et al.}
+        \resumeItemPlain{Tests long-horizon reasoning in vision-language-action models through language-guided robot manipulation.}
+      \resumeItemListEnd
+
   \resumeSubHeadingListEnd
 
 
