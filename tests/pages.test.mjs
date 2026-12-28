@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { JSDOM, ResourceLoader } from 'jsdom';
 import { registerHooks } from 'node:module';
+import { localize } from '../static/js/core/content.js';
 // jsdom provides the DOM; Node executes ESM. Give the data module the URL it
 // would have under a GitHub project site so URL behavior is tested faithfully.
 registerHooks({ load(url, context, nextLoad) {
@@ -791,7 +792,9 @@ test('news pins select homepage entries and editor uses readable dated content',
     assert.equal(document.querySelectorAll('#news .feature-editor-available li').length, value.items.length);
     assert.equal(document.querySelectorAll('#news-content [data-item-id]').length, value.items.length);
     const row = document.querySelector('#news .feature-editor-available li');
-    assert.match(row.textContent, /2026\.10\.16 · MOSS-Image/);
+    const first = localize(value.items[0], 'zh');
+    assert.equal(row.dataset.itemId, first.id);
+    assert.equal(row.querySelector('span').textContent, `${first.date} · ${JSDOM.fragment(first.content).textContent}`);
     assert.equal(row.querySelector('a'), null);
   } finally { env.cleanup(); }
 });

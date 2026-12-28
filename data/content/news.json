@@ -39,6 +39,22 @@
   },
   "items": [
     {
+      "id": "moss-image-modelscope-devcon-2026",
+      "date": "2026.12.12",
+      "translations": {
+        "en": {
+          "content": "I gave a talk titled <em>MOSS-Image: Open-Source Image Generation with Native Layout Control</em> at <a href=\"https://modelscope.cn/DevCon2026\" target=\"_blank\" rel=\"noopener noreferrer\">ModelScope DevCon 2026</a> in Shanghai. <a href=\"https://www.bilibili.com/video/BV11uUazTEPZ/\" target=\"_blank\" rel=\"noopener noreferrer\">[Video]</a>"
+        },
+        "zh": {
+          "content": "我在上海举行的<a href=\"https://modelscope.cn/DevCon2026\" target=\"_blank\" rel=\"noopener noreferrer\">2026 魔搭开发者大会</a>上作了题为《MOSS-Image：原生布局可控的开源图像生成探索与实践》的报告。<a href=\"https://www.bilibili.com/video/BV11uUazTEPZ/\" target=\"_blank\" rel=\"noopener noreferrer\">[视频回放]</a>"
+        },
+        "jp": {
+          "content": "上海で開催された <a href=\"https://modelscope.cn/DevCon2026\" target=\"_blank\" rel=\"noopener noreferrer\">ModelScope DevCon 2026</a> で「MOSS-Image：レイアウト制御を標準で備えたオープンソース画像生成モデルの開発と実践」と題して講演しました。<a href=\"https://www.bilibili.com/video/BV11uUazTEPZ/\" target=\"_blank\" rel=\"noopener noreferrer\">[講演動画]</a>"
+        }
+      },
+      "featuredOrder": 1
+    },
+    {
       "id": "moss-image-release",
       "date": "2026.10.16",
       "translations": {
@@ -52,7 +68,7 @@
           "content": "<a href=\"https://github.com/OpenMOSS/MOSS-Image\">MOSS-Image</a> をオープンソースとして公開しました。MOSS-Image-Base と MOSS-Image-SFT のコードとモデル重みが利用可能です！"
         }
       },
-      "featuredOrder": 1
+      "featuredOrder": 2
     },
     {
       "id": "cutetts-paper",
@@ -113,7 +129,7 @@
           "content": "<a href=\"https://arxiv.org/abs/2602.08794\">MOVA 技術報告</a>が公開されました。同時に<a href=\"https://mosi.cn/#models\">MOSS TTS Family</a> も公開されました！"
         }
       },
-      "featuredOrder": 2
+      "featuredOrder": 3
     },
     {
       "id": "2026-01-29",
@@ -129,7 +145,7 @@
           "content": "<a href=\"https://mosi.cn/models/mova\">MOVA</a> がリリースされました！"
         }
       },
-      "featuredOrder": 3
+      "featuredOrder": 4
     },
     {
       "id": "2026-01-26",
@@ -145,7 +161,7 @@
           "content": "<a href=\"https://github.com/OpenMOSS/MOSS-Speech\">MOSS-Speech</a> が <a href=\"https://iclr.cc/Conferences/2026\">ICLR 2026</a> に採択されました！"
         }
       },
-      "featuredOrder": 4
+      "featuredOrder": 5
     },
     {
       "id": "2026-01-18",
@@ -208,7 +224,7 @@
           "content": "<a href=\"https://github.com/OpenMOSS/MOSS-Speech\">MOSS-Speech</a> がリリースされました！"
         }
       },
-      "featuredOrder": 5
+      "featuredOrder": 6
     },
     {
       "id": "2025-06-26",
@@ -224,7 +240,7 @@
           "content": "<a href=\"https://github.com/OpenMOSS/VLABench\">VLABench</a> が <a href=\"https://iccv.thecvf.com/\">ICCV 2025</a> に採択されました！"
         }
       },
-      "featuredOrder": 6
+      "featuredOrder": 7
     },
     {
       "id": "2025-06-20",
@@ -255,7 +271,7 @@
           "content": "<a href=\"https://github.com/Phospheneser/DetectiveQA\">DetectiveQA</a> が <a href=\"https://workshop-llm-reasoning-planning.github.io/\">Reasoning and Planning for LLMs</a> @ <a href=\"https://www.iclr.cc/Conferences/2025\">ICLR 2025</a> に採択されました！"
         }
       },
-      "featuredOrder": 7
+      "featuredOrder": 8
     },
     {
       "id": "2025-03-05-11",
@@ -271,7 +287,7 @@
           "content": "<a href=\"https://github.com/OpenMOSS/VLABench\">VLABench</a> が <a href=\"https://iclr.cc/virtual/2025/workshop/23977\">Generative Models for Robot Learning</a> @ <a href=\"https://www.iclr.cc/Conferences/2025\">ICLR 2025</a> に採択されました！"
         }
       },
-      "featuredOrder": 8
+      "featuredOrder": 9
     },
     {
       "id": "2025-02-26",
@@ -287,7 +303,7 @@
           "content": "<a href=\"https://github.com/OpenMOSS/VLABench\">VLABench</a> は <a href=\"https://cvpr.thecvf.com/Conferences/2025\">CVPR 2025</a> の PC によって、著者リストに含まれていたレビュワーがレビューを提出し忘れたため <a href=\"https://openreview.net/forum?id=C6w5prnBlR\">デスクリジェクト</a> されました。しかし、PC に問い合わせたところ、本来の判定は <strong>採択（Accept）</strong> であることが判明しました！結果として、CVPR に採択された論文の中で、私たちの論文は、<i>accepted but desk-rejected</i> となった19本の論文のうちの1本となってしまいました。（笑）。"
         }
       },
-      "featuredOrder": 9
+      "featuredOrder": 10
     },
     {
       "id": "2025-01-26",
@@ -303,7 +319,7 @@
           "content": "<a href=\"https://github.com/OpenMOSS/SpeechGPT-2.0-preview\">SpeechGPT-2-preview</a> がリリースされました！"
         }
       },
-      "featuredOrder": 12
+      "featuredOrder": 13
     },
     {
       "id": "2025-01-13",
@@ -319,7 +335,7 @@
           "content": "<a href=\"https://github.com/Phospheneser/DetectiveQA\">DetectiveQA</a> がリリースされました！"
         }
       },
-      "featuredOrder": 10
+      "featuredOrder": 11
     },
     {
       "id": "2024-12-25",
@@ -335,7 +351,7 @@
           "content": "<a href=\"https://github.com/OpenMOSS/VLABench\">VLABench</a> プレビュー版がリリースされました！"
         }
       },
-      "featuredOrder": 11
+      "featuredOrder": 12
     }
   ]
 }

@@ -328,6 +328,21 @@
               "type": "デモ"
             }
           }
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV11uUazTEPZ/",
+          "icon": "./media/link_icon/bilibili.svg",
+          "translations": {
+            "en": {
+              "type": "Talk"
+            },
+            "zh": {
+              "type": "报告回放"
+            },
+            "jp": {
+              "type": "講演動画"
+            }
+          }
         }
       ],
       "translations": {
