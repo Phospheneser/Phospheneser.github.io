@@ -43,13 +43,13 @@
       "date": "2026.12.12",
       "translations": {
         "en": {
-          "content": "I gave a talk titled <em>MOSS-Image: Open-Source Image Generation with Native Layout Control</em> at <a href=\"https://modelscope.cn/DevCon2026\" target=\"_blank\" rel=\"noopener noreferrer\">ModelScope DevCon 2026</a> in Shanghai. <a href=\"https://www.bilibili.com/video/BV11uUazTEPZ/\" target=\"_blank\" rel=\"noopener noreferrer\">[Video]</a>"
+          "content": "I gave a <a href=\"https://www.bilibili.com/video/BV11uUazTEPZ/\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Watch the recording on Bilibili\">talk</a> titled <em>MOSS-Image: Open-Source Image Generation with Native Layout Control</em> at <a href=\"https://modelscope.cn/DevCon2026\" target=\"_blank\" rel=\"noopener noreferrer\">ModelScope DevCon 2026</a> in Shanghai."
         },
         "zh": {
-          "content": "我在上海举行的<a href=\"https://modelscope.cn/DevCon2026\" target=\"_blank\" rel=\"noopener noreferrer\">2026 魔搭开发者大会</a>上作了题为《MOSS-Image：原生布局可控的开源图像生成探索与实践》的报告。<a href=\"https://www.bilibili.com/video/BV11uUazTEPZ/\" target=\"_blank\" rel=\"noopener noreferrer\">[视频回放]</a>"
+          "content": "我在上海举行的<a href=\"https://modelscope.cn/DevCon2026\" target=\"_blank\" rel=\"noopener noreferrer\">2026 魔搭开发者大会</a>上作了题为《MOSS-Image：原生布局可控的开源图像生成探索与实践》的<a href=\"https://www.bilibili.com/video/BV11uUazTEPZ/\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"在哔哩哔哩观看报告回放\">报告</a>。"
         },
         "jp": {
-          "content": "上海で開催された <a href=\"https://modelscope.cn/DevCon2026\" target=\"_blank\" rel=\"noopener noreferrer\">ModelScope DevCon 2026</a> で「MOSS-Image：レイアウト制御を標準で備えたオープンソース画像生成モデルの開発と実践」と題して講演しました。<a href=\"https://www.bilibili.com/video/BV11uUazTEPZ/\" target=\"_blank\" rel=\"noopener noreferrer\">[講演動画]</a>"
+          "content": "上海で開催された <a href=\"https://modelscope.cn/DevCon2026\" target=\"_blank\" rel=\"noopener noreferrer\">ModelScope DevCon 2026</a> で「MOSS-Image：レイアウト制御を標準で備えたオープンソース画像生成モデルの開発と実践」と題して<a href=\"https://www.bilibili.com/video/BV11uUazTEPZ/\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Bilibili で講演動画を見る\">講演</a>しました。"
         }
       },
       "featuredOrder": 1
